@@ -1,0 +1,493 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-09T03:41:39.249713+00:00",
+  "katex": {
+    "css_url": "/katex/katex.min.css",
+    "woff2_count": 20
+  },
+  "total_figures": 17,
+  "volumes": [
+    {
+      "vol_num": "00",
+      "slug": "vol-00",
+      "content_url": "/content/vol-00.json",
+      "pdf_filename": "00_PhD_Roadmap_and_Draper_Alignment.pdf",
+      "title": "PhD Research Architecture & Just-in-Time Math Master Plan",
+      "subtitle": "Aligning 12 Modules of MIT/WHOI Math & Undersea Autonomy with the Three-Thrust Long-Term UUV PhD Agenda",
+      "running_title": "Vol 00 — PhD Research & Math Master Plan",
+      "mit_tags": [
+        "MIT Course 6 / 2 / 16",
+        "MIT-WHOI AOSE",
+        "M01–M12 Overview"
+      ],
+      "thrust_tag": "All 3 PhD Thrusts",
+      "read_time": "25 min read",
+      "prerequisites": "Basic calculus (derivatives, integrals, trig) + submarine/marine intuition",
+      "outcome": "Crystal-clear mental map linking every math tool, course, faculty lab, and 18–24 mo C++/ONNX milestone",
+      "module_keys": [
+        "vol00"
+      ],
+      "has_phase1_labs": true,
+      "backlog_phase_note": null,
+      "quiz_gate_count": 1,
+      "oral_question_count": 0,
+      "figures_included": [
+        "fig_00_architecture",
+        "fig_00_math_ladder"
+      ],
+      "toc": [
+        {
+          "id": "vol00-sec-1",
+          "level": 2,
+          "text": "1. The Operational Mission & Three-Thrust PhD Scope"
+        },
+        {
+          "id": "vol00-sec-2",
+          "level": 3,
+          "text": "Why the Three Thrusts Lock Together Like Gears"
+        },
+        {
+          "id": "vol00-sec-3",
+          "level": 2,
+          "text": "2. How Your Math Capabilities Scale From Basic Calculus to PhD Depth"
+        },
+        {
+          "id": "vol00-sec-4",
+          "level": 2,
+          "text": "3. Navigating Technical Scrutiny: The 4 Toughest Questions You Will Be Asked"
+        },
+        {
+          "id": "vol00-sec-5",
+          "level": 2,
+          "text": "4. Recommended Travel Reading Order Across This Series"
+        },
+        {
+          "id": "vol00-sec-6",
+          "level": 2,
+          "text": "Appendix: Self-Check & Reference Key (Vol 00)"
+        },
+        {
+          "id": "vol00-sec-7",
+          "level": 3,
+          "text": "Core Open Academic Reading List Across All Three Thrusts"
+        }
+      ]
+    },
+    {
+      "vol_num": "01",
+      "slug": "vol-01",
+      "content_url": "/content/vol-01.json",
+      "pdf_filename": "01_Frames_Rotations_and_Drift.pdf",
+      "title": "Marine Reference Frames, SO(2) Linear Algebra & The Anatomy of Drift",
+      "subtitle": "From Basic Calculus to 2×2 Rotation Matrices, RK4 Integration, and Random-Walk vs. Bias Scaling Laws",
+      "running_title": "Vol 01 — Marine Frames, SO(2) & Drift (M01)",
+      "mit_tags": [
+        "MIT 2.680",
+        "MIT 18.06",
+        "MIT 18.03",
+        "Module 01"
+      ],
+      "thrust_tag": "Foundation → Thrust 1 & 3",
+      "read_time": "35 min read",
+      "prerequisites": "Basic calculus (derivatives, integrals, unit-circle sine/cosine)",
+      "outcome": "Derive Marine NED kinematics cold, explain RK4 vs Euler, and prove √t vs t drift scaling",
+      "module_keys": [
+        "m01"
+      ],
+      "has_phase1_labs": true,
+      "backlog_phase_note": null,
+      "quiz_gate_count": 4,
+      "oral_question_count": 3,
+      "figures_included": [
+        "fig_01_skin_depth",
+        "fig_01_ned_frame",
+        "fig_01_euler_vs_rk4",
+        "fig_01_drift_anatomy"
+      ],
+      "toc": [
+        {
+          "id": "vol01-sec-1",
+          "level": 2,
+          "text": "1. Why GPS Dies Underwater: The Electromagnetic Skin Depth Bound"
+        },
+        {
+          "id": "vol01-sec-2",
+          "level": 2,
+          "text": "2. Marine NED vs. Body Frame & Just-in-Time Linear Algebra: SO(2)"
+        },
+        {
+          "id": "vol01-sec-3",
+          "level": 3,
+          "text": "From Right-Triangle Trig to Your First Matrix: R(\\psi) \\in SO(2)"
+        },
+        {
+          "id": "vol01-sec-4",
+          "level": 3,
+          "text": "Two Sacred Properties of Every Rotation Matrix"
+        },
+        {
+          "id": "vol01-sec-5",
+          "level": 3,
+          "text": "Why Angles Live on a Circle S^1 , Not the Real Line \\mathbb{R}"
+        },
+        {
+          "id": "vol01-sec-6",
+          "level": 2,
+          "text": "3. From Calculus I Riemann Sums to Differential Equations: Euler vs. RK4"
+        },
+        {
+          "id": "vol01-sec-7",
+          "level": 2,
+          "text": "4. The Anatomy of Drift: Why \\sqrt{t} ​ Is Manageable, t Is Dangerous, and t^2 Is Fatal"
+        },
+        {
+          "id": "vol01-sec-8",
+          "level": 3,
+          "text": "Back-at-Your-Desk Implementation Preview (Module 01)"
+        },
+        {
+          "id": "vol01-sec-9",
+          "level": 2,
+          "text": "Appendix: Self-Check & Oral Defense Verification (Vol 01)"
+        },
+        {
+          "id": "vol01-sec-10",
+          "level": 3,
+          "text": "Cold-Recall Oral Defense Questions (Test Yourself Before Closing M01)"
+        },
+        {
+          "id": "vol01-sec-11",
+          "level": 3,
+          "text": "Open Academic References"
+        }
+      ]
+    },
+    {
+      "vol_num": "02",
+      "slug": "vol-02",
+      "content_url": "/content/vol-02.json",
+      "pdf_filename": "02_Bayes_Covariance_and_Kalman.pdf",
+      "title": "Bayesian Thinking, Covariance Geometry, Kalman Filters & Passive BOTMA",
+      "subtitle": "Probability, SPD Eigenvalues, Observability Rank, Jacobians, Particle Filters, and Passive Sonar Bounds",
+      "running_title": "Vol 02 — Bayes, Kalman & Passive BOTMA (M02–M03)",
+      "mit_tags": [
+        "MIT 6.3700",
+        "MIT 16.320",
+        "MIT 16.322",
+        "MIT 18.02 / 18.06",
+        "Modules 02–03"
+      ],
+      "thrust_tag": "Foundation → Thrust 1 Residuals & Thrust 3 Beliefs",
+      "read_time": "45 min read",
+      "prerequisites": "Volume 01 (basic calc, 2×2 matrices, NED frames)",
+      "outcome": "Derive Kalman gain from Bayes' rule, interpret innovation residuals & observability rank, and prove BOTMA maneuver necessity",
+      "module_keys": [
+        "m02",
+        "m03"
+      ],
+      "has_phase1_labs": true,
+      "backlog_phase_note": null,
+      "quiz_gate_count": 4,
+      "oral_question_count": 3,
+      "figures_included": [
+        "fig_02_bayes_grid",
+        "fig_02_kalman_and_ellipse",
+        "fig_02_donut_and_botma"
+      ],
+      "toc": [
+        {
+          "id": "vol02-sec-1",
+          "level": 2,
+          "text": "1. Discrete Bayes' Rule: Shrinking the Spreading Cloud"
+        },
+        {
+          "id": "vol02-sec-2",
+          "level": 2,
+          "text": "2. Gaussians, Covariance Matrices \\Sigma , and Linear Algebra ( 18.06 )"
+        },
+        {
+          "id": "vol02-sec-3",
+          "level": 3,
+          "text": "Deriving the Kalman Gain Directly From Multiplying Two Gaussians"
+        },
+        {
+          "id": "vol02-sec-4",
+          "level": 2,
+          "text": "3. Discrete Linear Kalman Filter, Innovation Residuals & Observability Rank"
+        },
+        {
+          "id": "vol02-sec-5",
+          "level": 3,
+          "text": "Algebraic Observability: Proving What Cannot Be Estimated ( 18.06 / 16.320 )"
+        },
+        {
+          "id": "vol02-sec-6",
+          "level": 2,
+          "text": "4. Nonlinear Filtering (EKF, UKF, Particle Filters), Passive BOTMA & CRLB"
+        },
+        {
+          "id": "vol02-sec-7",
+          "level": 3,
+          "text": "Three Nonlinear Filters & When Each Breaks"
+        },
+        {
+          "id": "vol02-sec-8",
+          "level": 3,
+          "text": "Fisher Information & The Cramér–Rao Lower Bound (CRLB)"
+        },
+        {
+          "id": "vol02-sec-9",
+          "level": 2,
+          "text": "Appendix: Self-Check & Oral Defense Verification (Vol 02)"
+        },
+        {
+          "id": "vol02-sec-10",
+          "level": 3,
+          "text": "Cold-Recall Oral Defense Questions (Modules 02–03)"
+        },
+        {
+          "id": "vol02-sec-11",
+          "level": 3,
+          "text": "Open Academic References"
+        }
+      ]
+    },
+    {
+      "vol_num": "03",
+      "slug": "vol-03",
+      "content_url": "/content/vol-03.json",
+      "pdf_filename": "03_Hydrodynamics_FDI_and_Control.pdf",
+      "title": "6-DOF Hydrodynamics, Fault-vs-Environment FDI & Classical Control",
+      "subtitle": "SO(3) Quaternions, Multi-Hull Fossen Physics, Thrust 1 Residual Attribution, LQR/SMC & Arctic Ray Acoustics",
+      "running_title": "Vol 03 — Hydrodynamics, Thrust 1 FDI & Control (M04–M05)",
+      "mit_tags": [
+        "MIT 2.016 / 2.017J",
+        "MIT 16.30 / 16.322",
+        "MIT 6.8210",
+        "MIT 2.681",
+        "Modules 04–05"
+      ],
+      "thrust_tag": "Thrust 1 Core (Years 1–2)",
+      "read_time": "45 min read",
+      "prerequisites": "Volumes 01–02 (rotation matrices, ODEs, Bayes, observability, innovation residuals)",
+      "outcome": "Unpack 6-DOF Fossen dynamics, mathematically separate faults from halocline/currents, and connect LQR to RL",
+      "module_keys": [
+        "m04",
+        "m05"
+      ],
+      "has_phase1_labs": false,
+      "backlog_phase_note": "Offline Reader ready. Interactive Break-It Labs, FSRS v5 micro-drills, and Socratic decision trees for this volume are tracked in Phase 2+ Linear backlog milestones.",
+      "quiz_gate_count": 3,
+      "oral_question_count": 3,
+      "figures_included": [
+        "fig_03_power_wall",
+        "fig_03_fdi_disentanglement",
+        "fig_03_acoustics_munk_arctic"
+      ],
+      "toc": [
+        {
+          "id": "vol03-sec-1",
+          "level": 2,
+          "text": "1. 3D Orientation (SO(3) ): Euler Angles, Gimbal Lock & Unit Quaternions"
+        },
+        {
+          "id": "vol03-sec-2",
+          "level": 2,
+          "text": "2. The 6-DOF Fossen Equation, Cubic Power & Cross-Hull Scaling"
+        },
+        {
+          "id": "vol03-sec-3",
+          "level": 3,
+          "text": "The Cubic Power Wall (P \\propto U^3 ) & Multi-Hull Froude/Reynolds Scaling"
+        },
+        {
+          "id": "vol03-sec-4",
+          "level": 2,
+          "text": "3. Thrust 1 Core: Online Dynamics Estimation & Fault-vs-Environment Attribution"
+        },
+        {
+          "id": "vol03-sec-5",
+          "level": 2,
+          "text": "4. Inner-Loop Autopilot (PID, LQR, SMC) & Under-Ice Ray Acoustics"
+        },
+        {
+          "id": "vol03-sec-6",
+          "level": 3,
+          "text": "Ocean & Arctic Under-Ice Ray Acoustics ( 2.681 )"
+        },
+        {
+          "id": "vol03-sec-7",
+          "level": 2,
+          "text": "Appendix: Self-Check & Oral Defense Verification (Vol 03)"
+        },
+        {
+          "id": "vol03-sec-8",
+          "level": 3,
+          "text": "Cold-Recall Oral Defense Questions (Modules 04–05)"
+        },
+        {
+          "id": "vol03-sec-9",
+          "level": 3,
+          "text": "Open Academic References"
+        }
+      ]
+    },
+    {
+      "vol_num": "04",
+      "slug": "vol-04",
+      "content_url": "/content/vol-04.json",
+      "pdf_filename": "04_RL_and_Cross_Hull_Adaptation.pdf",
+      "title": "Reinforcement Learning & Generalized Cross-Hull Neural Adaptation",
+      "subtitle": "MDPs, Bellman Optimality, PPO/SAC, Thrust 2 Outer-Loop RMA Adapters, and C++17 / ONNX Deployment",
+      "running_title": "Vol 04 — RL & Thrust 2 Cross-Hull Adaptation (M07–M08)",
+      "mit_tags": [
+        "MIT 6.231",
+        "MIT 6.7920",
+        "MIT 6.8210",
+        "MIT Improbable AI",
+        "Modules 07–08"
+      ],
+      "thrust_tag": "Thrust 1 & 2 Core (Years 1–3)",
+      "read_time": "45 min read",
+      "prerequisites": "Volumes 01–03 (basic calc/gradients, probability, 6-DOF Fossen, LQR/HJB)",
+      "outcome": "Derive Bellman & PPO updates, design an outer-loop RMA cross-hull adapter, and specify the C++/ONNX bridge",
+      "module_keys": [
+        "m07",
+        "m08"
+      ],
+      "has_phase1_labs": false,
+      "backlog_phase_note": "Offline Reader ready. Interactive Break-It Labs, FSRS v5 micro-drills, and Socratic decision trees for this volume are tracked in Phase 2+ Linear backlog milestones.",
+      "quiz_gate_count": 3,
+      "oral_question_count": 3,
+      "figures_included": [
+        "fig_04_mdp_grid",
+        "fig_04_ppo_and_rma"
+      ],
+      "toc": [
+        {
+          "id": "vol04-sec-1",
+          "level": 2,
+          "text": "1. From LQR/HJB to Markov Decision Processes (MDPs) ( 6.231 )"
+        },
+        {
+          "id": "vol04-sec-2",
+          "level": 3,
+          "text": "Epistemic vs. Aleatoric Uncertainty & Model-Free Q-Learning"
+        },
+        {
+          "id": "vol04-sec-3",
+          "level": 2,
+          "text": "2. Continuous Deep RL: Policy Gradients, GAE, PPO & SAC ( 6.7920 )"
+        },
+        {
+          "id": "vol04-sec-4",
+          "level": 2,
+          "text": "3. Thrust 2 Core: Generalized Outer-Loop Cross-Hull Adapter (RMA)"
+        },
+        {
+          "id": "vol04-sec-5",
+          "level": 2,
+          "text": "4. The 18–24 Month Deliverable: Open-Source C++17 + ONNX Runtime Bridge"
+        },
+        {
+          "id": "vol04-sec-6",
+          "level": 2,
+          "text": "Appendix: Self-Check & Oral Defense Verification (Vol 04)"
+        },
+        {
+          "id": "vol04-sec-7",
+          "level": 3,
+          "text": "Cold-Recall Oral Defense Questions (Modules 07–08)"
+        },
+        {
+          "id": "vol04-sec-8",
+          "level": 3,
+          "text": "Open Academic References"
+        }
+      ]
+    },
+    {
+      "vol_num": "05",
+      "slug": "vol-05",
+      "content_url": "/content/vol-05.json",
+      "pdf_filename": "05_POMDPs_CBFs_and_Bounded_Risk.pdf",
+      "title": "POMDPs, Formal CBF Safety Gates & Bounded-Risk Mission Decisions",
+      "subtitle": "MOOS-IvP & Factor-Graph SLAM, Belief Fusion, Chance-Constrained CBFs, CVaR Risk Measures & Dec-POMDP Tracking",
+      "running_title": "Vol 05 — POMDPs, CBFs & Thrust 3 Bounded Risk (M06, M09–11)",
+      "mit_tags": [
+        "MIT 16.412",
+        "MIT 6.8210",
+        "MIT 2.680",
+        "MIT ACL / REALM",
+        "WHOI WARPLab",
+        "Modules 06, 09–11"
+      ],
+      "thrust_tag": "Thrust 3 Core (Years 3–4.5) & T1 Safety Gate",
+      "read_time": "45 min read",
+      "prerequisites": "Volumes 01–04 (Bayes, BOTMA, Fossen dynamics, MDPs/RL, RMA)",
+      "outcome": "Formulate CBF-QP shields, distinguish CVaR from expected value, and architect an auditable bounded-risk mission executive",
+      "module_keys": [
+        "m06",
+        "m09",
+        "m10",
+        "m11"
+      ],
+      "has_phase1_labs": false,
+      "backlog_phase_note": "Offline Reader ready. Interactive Break-It Labs, FSRS v5 micro-drills, and Socratic decision trees for this volume are tracked in Phase 2+ Linear backlog milestones.",
+      "quiz_gate_count": 3,
+      "oral_question_count": 3,
+      "figures_included": [
+        "fig_05_cbf_and_cvar",
+        "fig_05_executive_timeline",
+        "fig_05_marl_tracking"
+      ],
+      "toc": [
+        {
+          "id": "vol05-sec-1",
+          "level": 2,
+          "text": "1. Auditable Mission Architecture: MOOS-IvP & Factor-Graph SLAM ( M06 )"
+        },
+        {
+          "id": "vol05-sec-2",
+          "level": 2,
+          "text": "2. POMDPs, Multi-Source Belief Fusion & Information Gain ( M09 )"
+        },
+        {
+          "id": "vol05-sec-3",
+          "level": 2,
+          "text": "3. Deterministic Safety Gates & Control Barrier Functions (CBFs) ( M05 , M10 )"
+        },
+        {
+          "id": "vol05-sec-4",
+          "level": 2,
+          "text": "4. Thrust 3 Core: Coherent Tail Risk (\\text{CVaR}_\\alpha ​ ) & Auditable Mission Modes"
+        },
+        {
+          "id": "vol05-sec-5",
+          "level": 3,
+          "text": "The Auditable Four-Mode Mission Executive"
+        },
+        {
+          "id": "vol05-sec-6",
+          "level": 2,
+          "text": "5. Scaling to Long-Term Distributed Tracking: Dec-POMDPs & CTDE ( M11 )"
+        },
+        {
+          "id": "vol05-sec-7",
+          "level": 2,
+          "text": "Appendix: Self-Check & Oral Defense Verification (Vol 05)"
+        },
+        {
+          "id": "vol05-sec-8",
+          "level": 3,
+          "text": "Final PhD-Proposal Oral Defense Questions (Full 3-Thrust Synthesis)"
+        },
+        {
+          "id": "vol05-sec-9",
+          "level": 3,
+          "text": "Open Academic References"
+        }
+      ]
+    }
+  ]
+}
