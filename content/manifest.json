@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-09T06:37:52.268581+00:00",
+  "generated_at": "2026-12-09T09:02:10.622169+00:00",
   "katex": {
     "css_url": "/katex/katex.min.css",
     "woff2_count": 20
@@ -506,6 +506,14 @@
       "subtitle": "Wide-margin LaTeX reference card for Marine NED, Vol 00 scrutiny, M01 DR/RK4, M02 Bayes/KF, and M03 preview.",
       "category": "latex-guide",
       "size_kb": 202.0
+    },
+    {
+      "id": "covariance-eigen-guide",
+      "filename": "Covariance_Eigenvalues_Visual_Guide.pdf",
+      "title": "Covariance, Eigenvalues & Kalman Ellipses (Visual Guide)",
+      "subtitle": "Visual geometric guide with TikZ figures tying scatter clouds, matrices, eigenvectors, Kalman fusion, and NIS fault alarms together.",
+      "category": "latex-guide",
+      "size_kb": 196.4
     },
     {
       "id": "vol-00",
