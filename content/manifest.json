@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "generated_at": "2026-12-09T03:41:39.249713+00:00",
+  "schema_version": 2,
+  "generated_at": "2026-12-09T06:37:52.268581+00:00",
   "katex": {
     "css_url": "/katex/katex.min.css",
     "woff2_count": 20
@@ -488,6 +488,72 @@
           "text": "Open Academic References"
         }
       ]
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "curriculum-audit",
+      "filename": "UNDERSEA_AUTONOMY_CURRICULUM_AUDIT.pdf",
+      "title": "Master Curriculum & Lesson Audit (LaTeX PDF)",
+      "subtitle": "Snapshot of M01–M12 modules, existing vs. planned deliverables, MIT course audit, and 3-Thrust North Star.",
+      "category": "latex-guide",
+      "size_kb": 216.8
+    },
+    {
+      "id": "phase1-latex-summary",
+      "filename": "Phase1_Lesson_Reference_Summary.pdf",
+      "title": "Phase I Lesson Guide & LaTeX Formula Summary",
+      "subtitle": "Wide-margin LaTeX reference card for Marine NED, Vol 00 scrutiny, M01 DR/RK4, M02 Bayes/KF, and M03 preview.",
+      "category": "latex-guide",
+      "size_kb": 202.0
+    },
+    {
+      "id": "vol-00",
+      "filename": "00_PhD_Roadmap_and_Draper_Alignment.pdf",
+      "title": "Vol 00: PhD Research Architecture & Just-in-Time Math Master Plan",
+      "subtitle": "Aligning 12 Modules of MIT/WHOI Math & Undersea Autonomy with the Three-Thrust Long-Term UUV PhD Agenda",
+      "category": "study-volume",
+      "size_kb": 313.8
+    },
+    {
+      "id": "vol-01",
+      "filename": "01_Frames_Rotations_and_Drift.pdf",
+      "title": "Vol 01: Marine Reference Frames, SO(2) Linear Algebra & The Anatomy of Drift",
+      "subtitle": "From Basic Calculus to 2×2 Rotation Matrices, RK4 Integration, and Random-Walk vs. Bias Scaling Laws",
+      "category": "study-volume",
+      "size_kb": 499.1
+    },
+    {
+      "id": "vol-02",
+      "filename": "02_Bayes_Covariance_and_Kalman.pdf",
+      "title": "Vol 02: Bayesian Thinking, Covariance Geometry, Kalman Filters & Passive BOTMA",
+      "subtitle": "Probability, SPD Eigenvalues, Observability Rank, Jacobians, Particle Filters, and Passive Sonar Bounds",
+      "category": "study-volume",
+      "size_kb": 385.9
+    },
+    {
+      "id": "vol-03",
+      "filename": "03_Hydrodynamics_FDI_and_Control.pdf",
+      "title": "Vol 03: 6-DOF Hydrodynamics, Fault-vs-Environment FDI & Classical Control",
+      "subtitle": "SO(3) Quaternions, Multi-Hull Fossen Physics, Thrust 1 Residual Attribution, LQR/SMC & Arctic Ray Acoustics",
+      "category": "study-volume",
+      "size_kb": 385.2
+    },
+    {
+      "id": "vol-04",
+      "filename": "04_RL_and_Cross_Hull_Adaptation.pdf",
+      "title": "Vol 04: Reinforcement Learning & Generalized Cross-Hull Neural Adaptation",
+      "subtitle": "MDPs, Bellman Optimality, PPO/SAC, Thrust 2 Outer-Loop RMA Adapters, and C++17 / ONNX Deployment",
+      "category": "study-volume",
+      "size_kb": 329.6
+    },
+    {
+      "id": "vol-05",
+      "filename": "05_POMDPs_CBFs_and_Bounded_Risk.pdf",
+      "title": "Vol 05: POMDPs, Formal CBF Safety Gates & Bounded-Risk Mission Decisions",
+      "subtitle": "MOOS-IvP & Factor-Graph SLAM, Belief Fusion, Chance-Constrained CBFs, CVaR Risk Measures & Dec-POMDP Tracking",
+      "category": "study-volume",
+      "size_kb": 427.4
     }
   ]
 }
